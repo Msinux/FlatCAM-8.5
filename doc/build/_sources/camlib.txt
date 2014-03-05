@@ -1,4 +1,16 @@
-This is the main file for camlib
-=================================
+Camlib
+======
 
-Some text.
+.. automodule:: camlib
+
+.. autoclass:: Geometry
+    :members:
+
+.. autoclass:: Gerber(Geometry)
+    :members:
+
+.. autoclass:: Excellon
+    :members:
+
+.. autoclass:: CNCjob
+    :members:
