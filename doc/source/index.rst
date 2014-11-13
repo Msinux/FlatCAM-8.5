@@ -17,6 +17,7 @@ Contents:
    flatcamobj
    app
    devman
+   bugs
 
 
 
