@@ -49,8 +49,7 @@ class TclCommandCncjob(TclCommand.TclCommandSignaled):
             ('spindlespeed', 'Speed of the spindle in rpm (example: 4000).'),
             ('multidepth', 'Use or not multidepth cnccut.'),
             ('depthperpass', 'Height of one layer for multidepth.'),
-            ('outname', 'Name of the resulting Geometry object.'),
-            ('timeout', 'Max wait for job timeout before error.')
+            ('outname', 'Name of the resulting Geometry object.')
         ]),
         'examples': []
     }
