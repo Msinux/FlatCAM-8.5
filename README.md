@@ -1,3 +1,83 @@
+# FlatCAM 8.5 — AppImage portable (MCP Edition)
+
+> ⚠️ **Linux uniquement (x86_64)** — cette édition ne fonctionne PAS sur
+> Windows ni macOS. Un AppImage est un format Linux ; Windows et macOS ne
+> peuvent pas l'ouvrir. Si tu es sur Windows ou Mac, ne télécharge pas ce
+> fichier — je n'ai pas encore fait de version pour ces systèmes.
+
+## À propos de cette édition
+
+J'ai construit cette édition à partir de 100 % du code original de Juan Pablo
+Caram, créateur de FlatCAM — je n'ai rien inventé : tout le code du créateur
+est là, intact. Mon travail, c'est l'emballage portable AppImage et le serveur
+MCP que j'ai écrits. Ce sont des contributions officiellement de moi.
+
+Précision importante : je ne suis ni affilié ni approuvé par Juan Pablo Caram,
+qui n'a pas participé à cette édition. C'est une œuvre dérivée légitime
+(licence MIT), pas une contrefaçon : le code est authentique, l'emballage et
+les ajouts sont de ma main.
+
+- Projet original : FlatCAM — 2D Post-processing for Manufacturing
+  http://flatcam.org — (c) 2014-2016 Juan Pablo Caram, licence MIT
+- Base : FlatCAM 8.5, branche "old_flatcam_pyqt5" (commit b1909560)
+- Mes contributions : emballage AppImage + serveur MCP (mcp_flatcam.py)
+
+## Systèmes validés
+
+Testé et validé par moi sur :
+- Linux Mint 21.3 et ultérieur (dont 22.3)
+- Xubuntu 26.04
+- Ubuntu 22.04
+- Architecture : x86_64 (64 bits) uniquement
+
+## Utilisation — pour les débutants
+
+J'ai voulu que n'importe qui s'en serve, même sans rien connaître :
+
+0. Vérifie que tu es sur Linux 64 bits (x86_64). Ce fichier NE fonctionne PAS
+   sur Windows ni macOS.
+1. Télécharge le fichier `FlatCAM-8.5-Qt5-MCP-x86_64.AppImage`.
+2. Vérifie qu'il est de moi (facultatif mais recommandé) : télécharge le
+   `.sha256` publié avec la release, puis dans un terminal :
+   `sha256sum -c FlatCAM-8.5-Qt5-MCP-x86_64.AppImage.sha256`
+   « OK » = c'est bien mon fichier, pas une copie trouvée ailleurs.
+   (Une signature GPG `.asc` est aussi publiée avec la release.)
+3. Clic droit → Propriétés → Permissions →
+   « Autoriser l'exécution du fichier comme un programme ».
+4. Double-clique → l'interface de FlatCAM s'ouvre. Mode normal, sans IA.
+
+💡 Si tu n'as JAMAIS ouvert un terminal : appuie en même temps sur
+Ctrl + Alt + T — une fenêtre s'ouvre, c'est le terminal. Ou clic droit sur
+le bureau → « Ouvrir un terminal ». C'est tout.
+
+5. Mode IA (optionnel) — deux façons :
+
+   a) Tout seul, dans un terminal :
+      - Ouvre le terminal (Ctrl + Alt + T).
+      - Va dans le dossier du fichier. Exemple, s'il est dans
+        « Téléchargements » (ou « Downloads ») : tape
+        `cd Téléchargements` puis Entrée.
+      - Tape `./FlatCAM-8.5-Qt5-MCP-x86_64.AppImage --mcp` puis Entrée.
+      → L'interface s'ouvre ET mon serveur MCP démarre en même temps :
+        ton IA peut piloter FlatCAM.
+
+   b) Sans jamais ouvrir de terminal — demande à ton IA :
+      Tu peux demander à ton IA locale d'ouvrir et de piloter FlatCAM
+      toute seule. Pour ça, active le MCP dans ton agent IA et ajoute le
+      fichier FlatCAM comme serveur MCP (il le lancera avec l'argument
+      `--mcp`). Depuis ce moment, ton agent peut ouvrir l'app et
+      l'utiliser tout seul.
+
+Aucune installation : un seul fichier, rien à transporter d'un PC à l'autre.
+
+## Juridique
+
+- © 2026 Eric Champagne — emballage AppImage + serveur MCP (`mcp_flatcam.py`).
+- Code FlatCAM : licence MIT (c) Juan Pablo Caram — voir `LICENCE`.
+- Composants embarqués (Qt, PyQt5, CPython, bibliothèques) : voir `NOTICE`.
+- Ce projet n'est pas affilié au projet FlatCAM officiel.
+
+## Original part
 FlatCAM: 2D Computer-Aided PCB Manufacturing
 ============================================
 

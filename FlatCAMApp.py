@@ -616,8 +616,9 @@ class App(QtCore.QObject):
         self.shell.append_output("FlatCAM {}".format(self.version))
         if self.version_name:
             self.shell.append_output(" - {}".format(self.version_name))
-        self.shell.append_output("\n(c) 2014-{} Juan Pablo Caram\n\n".format(
+        self.shell.append_output("\n(c) 2014-{} Juan Pablo Caram\n".format(
             self.version_date[0]))
+        self.shell.append_output("Portable AppImage build by Eric Champagne (2026) - MCP Edition\n\n")
         self.shell.append_output("Type help to get started.\n\n")
 
         self.init_tcl()
@@ -1163,12 +1164,14 @@ class App(QtCore.QObject):
 
                 title = QtWidgets.QLabel(
                     "<font size=8><B>FlatCAM</B></font><BR>"
-                    "Version {} ({})<BR>"
+                    "Version {} ({}) - MCP Edition<BR>"
                     "<BR>"
                     "2D Computer-Aided Printed Circuit Board<BR>"
                     "Manufacturing.<BR>"
                     "<BR>"
-                    "(c) 2014-{} Juan Pablo Caram".format(
+                    "(c) 2014-{} Juan Pablo Caram<BR>"
+                    "<BR>"
+                    "Portable AppImage build by Eric Champagne (2026) - MCP Edition".format(
                         version,
                         version_date_str,
                         version_year

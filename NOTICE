@@ -1,0 +1,41 @@
+FlatCAM 8.5 — AppImage portable (MCP Edition)
+Copyright (c) 2026 Eric Champagne — emballage AppImage et serveur MCP.
+NOTICE des composants tiers
+
+Cet AppImage embarque des composants tiers. Leurs licences respectives
+s'appliquent. Textes de licence embarqués dans l'AppImage sauf mention
+contraire.
+
+1. Qt 5.15.19 (paquet PyQt5-Qt5) — GNU LGPL v3
+   Texte LGPL-3 complet déjà embarqué dans l'AppImage :
+   usr/lib/flatcam/site-packages/pyqt5_qt5-5.15.19.dist-info/LICENSE
+   Sources : The Qt Project (qt.io) — dépôt officiel Qt 5.15.
+
+2. PyQt5 5.15.11 — GNU GPL v3
+   Texte GPL-3 complet embarqué dans l'AppImage : GPL-3.txt (racine).
+   Conformément à la GPL-3 section 6, je (Eric Champagne) m'engage à fournir,
+   sur demande, une copie lisible par machine des sources correspondantes de
+   PyQt5 5.15.11, valable au moins trois ans. Les sources sont aussi
+   disponibles chez Riverbank Computing (riverbankcomputing.com).
+
+3. PyQt5-sip 12.20.1 — BSD-2-Clause
+   Texte embarqué : usr/lib/flatcam/site-packages/pyqt5_sip-12.20.1.dist-info/licenses/
+
+4. CPython 3.11.18 (python-build-standalone) — Licence PSF
+   Sources : github.com/indygreg/python-build-standalone et python.org
+
+5. Bibliothèques Python (textes de licence embarqués dans l'AppImage sous
+   usr/lib/flatcam/site-packages/*.dist-info/licenses/) :
+   - numpy 1.26.4 — BSD-3-Clause
+   - scipy 1.17.1 — BSD-3-Clause
+   - matplotlib 3.11.2 — licence matplotlib (compatible BSD)
+   - Shapely 1.8.5.post1 — BSD (inclut GEOS)
+   - rtree 1.4.1 — MIT
+   - svg.path 7.1 — MIT
+   - simplejson 4.3.0 — MIT OR AFL-2.1
+   - pillow 13.0.0 — MIT-CMU
+   - mcp 2.3.0 — MIT (+ dépendances : starlette, uvicorn, anyio, pydantic,
+     httpx, cffi, cryptography, etc. — textes embarqués)
+
+FlatCAM lui-même (le code de l'application) est sous licence MIT — voir le
+fichier LICENCE. (c) 2014-2016 Juan Pablo Caram.

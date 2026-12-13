@@ -9,6 +9,10 @@
 # ################################################
 #  FlatCAM - Version settings                   #
 # ################################################
+#
+# Portable AppImage build (x86_64, Debian >= 12,
+# Ubuntu >= 22.04) packaged by Eric Champagne (2026).
+#
 
 import logging
 
@@ -29,6 +33,6 @@ def setup(app):
         app.log.setLevel(logging.DEBUG)
 
     if version["name"] is None and version["release"] is False:
-        app.version_name = "Development Version"
+        app.version_name = "MCP Edition"
     else:
         app.version_name = version["name"]
