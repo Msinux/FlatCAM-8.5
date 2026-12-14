@@ -36,12 +36,13 @@ J'ai voulu que n'importe qui s'en serve, même sans rien connaître :
 
 0. Vérifie que tu es sur Linux 64 bits (x86_64). Ce fichier NE fonctionne PAS
    sur Windows ni macOS.
-1. Télécharge le fichier `FlatCAM-8.5-Qt5-MCP-x86_64.AppImage`.
+1. Télécharge le fichier [FlatCAM-8.5-Qt5-MCP-x86_64.AppImage](https://github.com/Msinux/FlatCAM-8.5/releases/download/v8.5-mcp/FlatCAM-8.5-Qt5-MCP-x86_64.AppImage).
 2. Vérifie qu'il est de moi (facultatif mais recommandé) : télécharge le
-   `.sha256` publié avec la release, puis dans un terminal :
+   [.sha256](https://github.com/Msinux/FlatCAM-8.5/releases/download/v8.5-mcp/FlatCAM-8.5-Qt5-MCP-x86_64.AppImage.sha256)
+   publié avec la release, puis dans un terminal :
    `sha256sum -c FlatCAM-8.5-Qt5-MCP-x86_64.AppImage.sha256`
    « OK » = c'est bien mon fichier, pas une copie trouvée ailleurs.
-   (Une signature GPG `.asc` est aussi publiée avec la release.)
+   (Une signature GPG [.asc](https://github.com/Msinux/FlatCAM-8.5/releases/download/v8.5-mcp/FlatCAM-8.5-Qt5-MCP-x86_64.AppImage.asc) est aussi publiée avec la release.)
 3. Clic droit → Propriétés → Permissions →
    « Autoriser l'exécution du fichier comme un programme ».
 4. Double-clique → l'interface de FlatCAM s'ouvre. Mode normal, sans IA.
